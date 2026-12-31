@@ -1,0 +1,26 @@
+# Blender
+*.blend1
+*.blend2
+*.blend@*
+
+# Renders intermedios pesados (conservar selectos vía LFS si se necesita)
+renders/**/*.exr
+renders/**/*.png
+renders/**/*.jpg
+!renders/**/README.md
+
+# Entregables grandes: preferir Git LFS; ignorar por defecto binarios locales
+deliverables/**/*.mp4
+!deliverables/**/README.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Python / caches
+__pycache__/
+*.pyc
+.venv/
